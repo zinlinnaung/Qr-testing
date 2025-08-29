@@ -321,6 +321,9 @@ export default function QrCodeGenerator() {
                 label="Enter text or URL"
                 variant="outlined"
                 fullWidth
+                multiline
+                rows={4}
+                maxRows={10} // expands up to 10 rows
                 value={text}
                 onChange={(e) => setText(e.target.value)}
                 sx={{ mb: 2 }}
